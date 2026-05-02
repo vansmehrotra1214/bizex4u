@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vansh — Outbound Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0b0d12', muted: '#48576c', orange: '#ff6f1a', yellow: '#f3d152', blue: '#0d66da', paper: '#f3f3f1'
+          },
+          boxShadow: { hand: '4px 4px 0 #000' },
+          borderRadius: { hand: '16px' },
+          fontFamily: { hand: ['Patrick Hand', 'Comic Neue', 'sans-serif'], comic: ['Comic Neue', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    body{font-family:'Patrick Hand','Comic Neue',sans-serif;background:radial-gradient(#d9d9d9 1.2px,transparent 1.2px),#f3f3f1;background-size:26px 26px}
+  </style>
+</head>
+<body class="text-ink text-lg leading-[1.35]">
+  <header class="border-b-2 border-dashed border-zinc-600">
+    <div class="max-w-[1120px] w-[92%] mx-auto grid grid-cols-1 md:grid-cols-[180px_1fr_240px] items-center gap-3 py-2">
+      <a class="text-[2.2rem] md:text-[3rem] font-bold tracking-[-1px] text-blue justify-self-center md:justify-self-start" href="#">vansh<span class="text-orange">.</span></a>
+      <nav class="flex flex-wrap justify-center items-center gap-4 md:gap-6 text-[1.15rem] md:text-[1.7rem] font-semibold text-zinc-700" aria-label="Main navigation">
+        <a class="underline decoration-orange underline-offset-4" href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#proof">Proof</a><a href="#resources">Resources</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="justify-self-center md:justify-self-end inline-flex items-center justify-center min-w-[220px] border-2 border-black rounded-[16px] px-5 py-2 bg-orange text-white font-comic font-bold text-xl md:text-3xl shadow-hand hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#000] transition" href="#contact">Work With Me ✦</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="max-w-[1120px] w-[92%] mx-auto pt-8 pb-12 md:pt-11 md:pb-14">
+      <p class="ml-auto w-max border-2 border-black rounded-full bg-orange text-white px-4 py-1 text-base md:text-xl shadow-hand">Open to new clients ✦</p>
+      <h1 class="text-[40px] md:text-[64px] leading-[0.95] tracking-[-0.02em] max-w-[980px] mt-2 mb-3">I book meetings with brands you've <span class="bg-gradient-to-b from-transparent from-[60%] to-yellow to-[60%]">actually</span> heard of.</h1>
+      <p class="text-muted text-[1.15rem] md:text-[1.65rem] max-w-[830px]">Outbound sales, cold email, and meeting generation — for Indian B2B SaaS companies ready to move fast.</p>
+      <div class="flex flex-wrap gap-3 mt-5">
+        <a class="inline-flex items-center justify-center border-2 border-black rounded-[16px] px-5 py-2 bg-blue text-white font-comic font-bold text-xl md:text-3xl shadow-hand hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#000] transition" href="#proof">See My Work →</a>
+        <a class="inline-flex items-center justify-center border-2 border-black rounded-[16px] px-5 py-2 bg-white text-ink font-comic font-bold text-xl md:text-3xl shadow-hand hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#000] transition" href="#services">View Services</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
